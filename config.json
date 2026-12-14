@@ -1,0 +1,9 @@
+{
+  "announcement": { "id": "", "text": "", "link": "", "linkText": "", "active": false },
+  "maintenance": "",
+  "featured": [],
+  "hidden": [],
+  "extraChannels": [],
+  "extraRadio": [],
+  "minVersion": 0
+}
