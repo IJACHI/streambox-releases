@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>StreamBox — download</title>
+<style>
+  :root{color-scheme:dark}
+  body{margin:0;min-height:100vh;display:flex;align-items:center;justify-content:center;background:radial-gradient(ellipse at 70% 20%,#3a0d12,#0b0b0f 60%);color:#ececf1;font:16px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;padding:24px;box-sizing:border-box}
+  main{max-width:520px;text-align:center}
+  h1{font-size:44px;margin:0;color:#e50914;letter-spacing:1px;font-weight:900}
+  h1 span{color:#fff}
+  p{color:#b4b4c0}
+  .btn{display:inline-block;margin:18px 0 8px;padding:14px 30px;border-radius:8px;background:#e50914;color:#fff;font-weight:800;text-decoration:none;font-size:18px}
+  .small{font-size:13px;color:#8a8a98}
+  ol{text-align:left;color:#b4b4c0;font-size:14px}
+</style>
+</head>
+<body>
+<main>
+  <h1>STREAM<span>BOX</span></h1>
+  <p>Thousands of free live TV channels and radio stations from around the world, in one app.</p>
+  <a class="btn" href="StreamBox.apk" download>Download for Android</a>
+  <div class="small" id="ver"></div>
+  <ol>
+    <li>Tap <b>Download for Android</b>.</li>
+    <li>Open the downloaded file. If Android asks, allow installs from your browser.</li>
+    <li>Tap <b>Install</b>. The app updates itself when new versions come out.</li>
+  </ol>
+  <p class="small">Requires Android 8 or newer. Works on phones, tablets and Android TV.</p>
+</main>
+<script>
+fetch("version.json?t=" + Date.now()).then(r => r.json()).then(v => {
+  document.getElementById("ver").textContent = "Version " + v.versionName + " · " + new Date(v.date).toLocaleDateString();
+}).catch(() => {});
+</script>
+</body>
+</html>
